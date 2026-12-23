@@ -1,0 +1,6 @@
+{
+  "name": "ماذا اختفى؟ – What Disappeared?",
+  "description": "لعبة ذكاء وذاكرة ممتعة لجميع الأعمار: احفظ العناصر، اكتشف ما اختفى، وطوّر تركيزك عبر مستويات متدرجة وتحديات لا تنتهي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
